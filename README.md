@@ -71,9 +71,7 @@ An AI/ML learning and implementation project covering customer churn prediction,
 
 A collection of applied machine learning projects, including customer churn prediction, CIFAR-10 image classification and energy demand forecasting.
 
-### 🤟 SAMVAAD — Indian Sign Language Translation
-
-[View SAMVAAD Project](YOUR_SAMVAAD_REPOSITORY_URL)
+### 🤟 [SAMVAAD — Indian Sign Language Translation](YOUR_SAMVAAD_REPOSITORY_URL)
 
 An AI-driven Indian Sign Language translation tool built to support accessible communication. Winner of HackerWar 5.0.
 
