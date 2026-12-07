@@ -87,7 +87,7 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 </div>
 
----
+--- 
 
 ## 🔥 GitHub Streak
 
