@@ -1,4 +1,4 @@
-<!-- Profile README for smruty9068 -->
+<!-- GitHub Profile README -->
 
 <div align="center">
 
@@ -8,9 +8,11 @@
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+with+Machine+Learning;Exploring+Deep+Learning+%26+Generative+AI;Learning+LangChain%2C+RAG+%26+LLM+Applications" alt="Typing introduction" />
 
-<br><br>
+<br>
 
-[![GitHub](https://img.shields.io/badge/GitHub-smruty9068-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smruty9068)
+<a href="https://github.com/smruty9068">
+  <img src="https://img.shields.io/badge/GitHub-smruty9068-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Profile"/>
+</a>
 
 </div>
 
@@ -81,9 +83,13 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 <div align="center">
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api?username=smruty9068&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true&amp;rank_icon=github" alt="Smrutymayee's GitHub statistics"/>
+<a href="https://github.com/smruty9068">
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=smruty9068&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Smrutymayee GitHub Statistics"/>
+</a>
 
-<img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smruty9068&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most used languages"/>
+<a href="https://github.com/smruty9068?tab=repositories">
+  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=smruty9068&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages"/>
+</a>
 
 </div>
 
@@ -93,7 +99,7 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=smruty9068&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub streak statistics"/>
+<img src="https://streak-stats.demolab.com?user=smruty9068&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Streak"/>
 
 </div>
 
@@ -103,7 +109,9 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 <div align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=smruty9068&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub contribution activity graph"/>
+<a href="https://github.com/smruty9068">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=smruty9068&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub Contribution Activity"/>
+</a>
 
 </div>
 
@@ -113,10 +121,5 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-smruty9068-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smruty9068)
-
-<br>
-
-**Thanks for visiting my profile! Feel free to explore my repositories.** ⭐
-
-</div>
+<a href="https://github.com/smruty9068">
+  <img src=
