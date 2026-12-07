@@ -1,0 +1,37 @@
+name: Animated Contribution Wave
+
+on:
+  schedule:
+    - cron: "15 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  timeline:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate Animated Contribution Wave
+        uses: PasinduSuraweera/timeline-action@v1
+        with:
+          user: smruty9068
+          out: assets/timeline.svg
+          theme: ice
+          rider: surfer
+          speed: 25
+          weeks: 52
+
+      - name: Commit Wave Animation
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/timeline.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update animated contribution wave"
+            git push
+          fi
