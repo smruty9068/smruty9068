@@ -1,0 +1,129 @@
+name: Animated GitHub Statistics
+
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 0 * * *"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Generate Animated Statistics
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          mkdir -p assets
+
+          python - <<'PY'
+          import os
+          import json
+          import urllib.request
+          from html import escape
+
+          username = "smruty9068"
+          token = os.environ["GH_TOKEN"]
+
+          def github_api(endpoint):
+              req = urllib.request.Request(
+                  f"https://api.github.com/{endpoint}",
+                  headers={
+                      "Authorization": f"Bearer {token}",
+                      "Accept": "application/vnd.github+json",
+                      "User-Agent": "animated-github-stats"
+                  }
+              )
+              with urllib.request.urlopen(req) as response:
+                  return json.load(response)
+
+          user = github_api(f"users/{username}")
+          repos = github_api(f"users/{username}/repos?per_page=100&type=owner")
+
+          stars = sum(repo["stargazers_count"] for repo in repos)
+          repositories = user["public_repos"]
+          followers = user["followers"]
+
+          metrics = [
+              ("TOTAL STARS", stars, "#38bdf8"),
+              ("REPOSITORIES", repositories, "#a78bfa"),
+              ("FOLLOWERS", followers, "#4ade80")
+          ]
+
+          svg = ['''<svg xmlns="http://www.w3.org/2000/svg"
+              width="850" height="290" viewBox="0 0 850 290">
+          <rect width="850" height="290" rx="20" fill="#0d1117"/>
+          <rect x="1" y="1" width="848" height="288"
+                rx="20" fill="none" stroke="#30363d"/>
+
+          <style>
+          .title {
+              font: bold 24px monospace;
+              fill: #e6edf3;
+          }
+          .label {
+              font: 15px monospace;
+              fill: #8b949e;
+          }
+          .number {
+              font: bold 36px monospace;
+          }
+          .bar {
+              transform-box: fill-box;
+              transform-origin: left center;
+              animation: grow 2s ease-out both;
+          }
+          @keyframes grow {
+              from { transform: scaleX(0); }
+              to { transform: scaleX(1); }
+          }
+          </style>
+
+          <text x="425" y="48" text-anchor="middle"
+                class="title">SMRUTYMAYEE | GITHUB STATS</text>
+          <line x1="40" y1="70" x2="810" y2="70"
+                stroke="#30363d"/>
+          ''']
+
+          for i, (label, value, color) in enumerate(metrics):
+              x = 50 + i * 270
+              svg.append(f'''
+              <text x="{x}" y="120" class="label">{escape(label)}</text>
+              <text x="{x}" y="170" class="number" fill="{color}">
+                  {value}
+              </text>
+              <rect x="{x}" y="195" width="220" height="9"
+                    rx="4" fill="#21262d"/>
+              <rect class="bar" x="{x}" y="195"
+                    width="{min(220, max(15, value * 4))}"
+                    height="9" rx="4" fill="{color}"/>
+              ''')
+
+          svg.append('''
+          <text x="425" y="260" text-anchor="middle"
+                font-family="monospace" font-size="13"
+                fill="#8b949e">
+              Automatically updated using GitHub Actions
+          </text>
+          </svg>
+          ''')
+
+          with open("assets/animated-stats.svg", "w") as file:
+              file.write("\n".join(svg))
+          PY
+
+      - name: Commit Animated Statistics
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/animated-stats.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Update animated GitHub statistics"
+            git push
+          fi
