@@ -104,20 +104,14 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 </div>
 
 ---
+---
+
+## 🌐 3D Contribution Calendar
+
+![3D Contribution Calendar](./profile-3d-contrib/profile-night-rainbow.svg)
 
 ---
 
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-![GitHub Snake Animation](https://raw.githubusercontent.com/smruty9068/smruty9068/output/github-contribution-grid-snake-dark.svg)
-
-</div>
-
----
 
 ## 🤝 Connect With Me
 
