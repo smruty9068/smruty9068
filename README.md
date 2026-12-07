@@ -105,13 +105,15 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 ---
 
+---
+
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-<a href="https://github.com/smruty9068">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=smruty9068&amp;theme=tokyo-night&amp;hide_border=true&amp;area=true" alt="GitHub Contribution Activity"/>
-</a>
+[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=smruty9068&theme=tokyo-night)](https://github.com/smruty9068)
 
 </div>
 
@@ -121,5 +123,10 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 <div align="center">
 
-<a href="https://github.com/smruty9068">
-  <img src=
+[![GitHub](https://img.shields.io/badge/GitHub-smruty9068-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smruty9068)
+
+<br><br>
+
+**Thanks for visiting my profile! Feel free to explore my repositories.** ⭐
+
+</div>
