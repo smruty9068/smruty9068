@@ -98,13 +98,14 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 </div>
 
 ---
----
 
-## 🌐 3D Contribution Calendar
+## 🌊 Contribution Activity
 
-![3D Contribution Calendar](./profile-3d-contrib/profile-night-rainbow.svg)
+<div align="center">
 
----
+![Animated Contribution Wave](./assets/timeline.svg)
+
+</div>
 
 
 ## 🤝 Connect With Me
