@@ -105,15 +105,15 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 ---
 
+---
+
 ## 📈 Contribution Activity
 
 <div align="center">
 
-[![View My Contributions](https://img.shields.io/badge/View_My_Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smruty9068?tab=overview)
+![GitHub Contribution Snake](https://raw.githubusercontent.com/smruty9068/smruty9068/output/github-contribution-grid-snake-dark.svg)
 
 </div>
-
----
 
 ## 🤝 Connect With Me
 
