@@ -6,13 +6,11 @@
 
 ### Computer Science Engineer | AI/ML & Generative AI Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+with+Machine+Learning;Exploring+Deep+Learning+%26+Generative+AI;Learning+LangChain%2C+RAG+%26+LLM+Applications" alt="Typing introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=22&amp;pause=1000&amp;color=38BDF8&amp;center=true&amp;vCenter=true&amp;width=700&amp;lines=Building+with+Machine+Learning;Exploring+Deep+Learning+%26+Generative+AI;Learning+LangChain%2C+RAG+%26+LLM+Applications" alt="Typing introduction"/>
 
-<br>
+<br><br>
 
-<a href="https://github.com/smruty9068">
-  <img src="https://img.shields.io/badge/GitHub-smruty9068-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub Profile"/>
-</a>
+[![GitHub](https://img.shields.io/badge/GitHub-smruty9068-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smruty9068)
 
 </div>
 
@@ -75,6 +73,8 @@ A collection of applied machine learning projects, including customer churn pred
 
 ### 🤟 SAMVAAD — Indian Sign Language Translation
 
+[View SAMVAAD Project](YOUR_SAMVAAD_REPOSITORY_URL)
+
 An AI-driven Indian Sign Language translation tool built to support accessible communication. Winner of HackerWar 5.0.
 
 ---
@@ -84,11 +84,11 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 <div align="center">
 
 <a href="https://github.com/smruty9068">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api?username=smruty9068&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="Smrutymayee GitHub Statistics"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=smruty9068&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Statistics"/>
 </a>
 
 <a href="https://github.com/smruty9068?tab=repositories">
-  <img height="180" src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=smruty9068&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages"/>
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smruty9068&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages"/>
 </a>
 
 </div>
@@ -105,15 +105,11 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 ---
 
----
-
----
-
 ## 📈 Contribution Activity
 
 <div align="center">
 
-[![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=smruty9068&theme=tokyo-night)](https://github.com/smruty9068)
+[![View My Contributions](https://img.shields.io/badge/View_My_Contributions-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/smruty9068?tab=overview)
 
 </div>
 
