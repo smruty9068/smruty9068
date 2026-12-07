@@ -83,13 +83,9 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 <div align="center">
 
-<a href="https://github.com/smruty9068">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=smruty9068&amp;show_icons=true&amp;theme=tokyonight&amp;hide_border=true" alt="GitHub Statistics"/>
-</a>
+<img src="./profile/stats.svg" height="180" alt="GitHub Statistics">
 
-<a href="https://github.com/smruty9068?tab=repositories">
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=smruty9068&amp;layout=compact&amp;theme=tokyonight&amp;hide_border=true" alt="Most Used Languages"/>
-</a>
+<img src="./profile/top-langs.svg" height="180" alt="Most Used Languages">
 
 </div>
 
