@@ -77,15 +77,17 @@ An AI-driven Indian Sign Language translation tool built to support accessible c
 
 ---
 
+---
+
 ## 📊 GitHub Statistics
 
 <div align="center">
 
-<img src="./profile/stats.svg" height="180" alt="GitHub Statistics">
-
-<img src="./profile/top-langs.svg" height="180" alt="Most Used Languages">
+![Animated GitHub Statistics](./assets/animated-stats.svg)
 
 </div>
+
+---
 
 --- 
 
