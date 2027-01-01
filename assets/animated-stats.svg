@@ -57,7 +57,7 @@
 
     <text x="590" y="120" class="label">FOLLOWERS</text>
     <text x="590" y="170" class="number" fill="#4ade80">
-        2
+        3
     </text>
     <rect x="590" y="195" width="220" height="9"
           rx="4" fill="#21262d"/>
